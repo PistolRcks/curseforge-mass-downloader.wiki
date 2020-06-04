@@ -1,3 +1,4 @@
+## The File Structure Explained
 In all CurseForge modpack zip files, there is a file at the root called `manifest.json`. `curseforge-mass-downloader` uses this file to download mods. The file structure is as follows:
 
 ```
@@ -23,7 +24,7 @@ In all CurseForge modpack zip files, there is a file at the root called `manifes
       "projectID": `int`,
       "fileID": `int`,
       "required": `bool`
-    },
+    }
     [ may include any number of files ]
 }
 ```
@@ -40,3 +41,20 @@ In all CurseForge modpack zip files, there is a file at the root called `manifes
 * `files - projectID`: Project ID of a mod. Found of the right side of the mod's page. [e.g. `235279`]
 * `files - fileID`: ID of the mod's specific version. Found in the address of the mod's specific version's page (i.e. `https://www.curseforge.com/minecraft/mc-mods/{modName}/files/{fileID}`). The script will automatically choose the latest version if this is not present. [e.g. 2518667]
 * `files - required`: Denotes if the mod is required or not. Currently is ignored, and all mods will download.
+
+## The Bottom Line
+Essentially, the file can be cut down to this:
+```
+{
+  "minecraft": {
+    "version": `string`
+  },
+  "files": [
+    {
+      "projectID": `int`,
+      "fileID": `int`,
+      "required": `bool`
+    }
+    [ may include any number of files ]
+}
+```
