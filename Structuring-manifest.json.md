@@ -30,8 +30,8 @@ In all CurseForge modpack zip files, there is a file at the root called `manifes
 ```
 
 * `minecraft - version`: The name of the Minecraft version. [e.g. `"1.12.2"`]
-* `minecraft - modLoaders - id`: The id of the modloader used in the modpack. Not used in the script. [e.g. `"forge-14.23.5.2838"`]
-* `minecraft - modLoaders - primary`: Unsure. Possibly the first modloader to use, and other modloaders are failsafes. Not used in the script.
+* `minecraft - modLoaders - id`: The id of the modLoader used in the modpack. [e.g. `"forge-14.23.5.2838"`]
+* `minecraft - modLoaders - primary`: Unsure. Possibly the first modLoader to use, and other modLoaders are failsafes. In the script, the first primary modloader is the only one downloaded, and the rest are ignored.
 * `manifestType`: Unsure. "minecraftModpack" may be the only manifestType for modpacks. Not used in the script. [e.g. `"minecraftModpack"`]
 * `manifestVersion`: Unsure. Not used in the script. [e.g. `1`]
 * `name`: Name of the modpack. Not used in the script. [e.g. `"FooBar Modpack"`]
